@@ -1,11 +1,11 @@
 import { Link, useParams } from 'react-router-dom'
 import { projects } from '../data/portfolio.js'
-import { axisArchitecture, clinicArchitecture, clinicRoles, clinicScores } from '../data/docs.js'
+import { axisArchitecture, beanArchitecture, beanChecks, beanRoles, clinicArchitecture, clinicRoles, clinicScores } from '../data/docs.js'
 import useTitle from '../hooks/useTitle.js'
 import ProjectHeader from '../components/ProjectHeader.jsx'
 import VisitSimulator from '../components/docs/VisitSimulator.jsx'
 import QuizDemo from '../components/docs/QuizDemo.jsx'
-import { ArchitectureMap, Evaluation, RoleExplorer, ScoreCalculator } from '../components/docs/Blocks.jsx'
+import { ArchitectureMap, CheckList, Evaluation, RoleExplorer, ScoreCalculator } from '../components/docs/Blocks.jsx'
 import { Levels } from '../components/StoryExtras.jsx'
 import { DownloadButtons, ProjectLinks } from '../components/Projects.jsx'
 import { container } from '../components/ui.jsx'
@@ -29,6 +29,14 @@ const manuals = {
       ['levels', 'Level map', 'Each continent unlocks the next.', <Levels />],
       ['scoring', 'Scoring calculator', 'Faster answers and longer streaks earn more.', <ScoreCalculator />],
       ['architecture', 'Inside the Unity project', 'Select a part to see its job.', <ArchitectureMap nodes={axisArchitecture} />],
+    ],
+  },
+  beanbrew: {
+    intro: 'How Bean & Brew works, from the owner’s console to the barista’s screen.',
+    sections: [
+      ['roles', 'Who uses it', 'Four modules, one shared database. Pick a role to see what it can do.', <RoleExplorer roles={beanRoles} />],
+      ['architecture', 'How it fits together', 'Select a part to see its job.', <ArchitectureMap nodes={beanArchitecture} />],
+      ['tests', 'What the tests checked', 'The database test suite ran on December 17, 2026 and passed 100 of 100 checks. It does not cover a live Supabase deployment or the payment gateway webhook.', <CheckList rows={beanChecks} />],
     ],
   },
 }

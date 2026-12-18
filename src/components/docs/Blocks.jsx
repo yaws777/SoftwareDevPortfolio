@@ -88,6 +88,22 @@ export function Evaluation({ scores }) {
   )
 }
 
+export function CheckList({ rows }) {
+  return (
+    <ul className={`${card} divide-y divide-border px-5`}>
+      {rows.map(([area, text]) => (
+        <li key={area} className="grid gap-1 py-3 sm:grid-cols-[13rem_1fr_auto] sm:items-center sm:gap-4">
+          <span className="font-semibold text-heading">{area}</span>
+          <span className="text-muted">{text}</span>
+          <span className="flex items-center gap-1 font-semibold text-link">
+            <Check className="size-4" aria-hidden="true" /> Passed
+          </span>
+        </li>
+      ))}
+    </ul>
+  )
+}
+
 export function ScoreCalculator() {
   const [left, setLeft] = useState(50)
   const [streak, setStreak] = useState(1)

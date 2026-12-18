@@ -5,7 +5,7 @@ import Gallery from './Gallery.jsx'
 import Tabs from './Tabs.jsx'
 import { card } from './ui.jsx'
 
-function Compare({ rows }) {
+function Compare({ rows, label }) {
   const [after, setAfter] = useState(false)
   return (
     <div className={`${card} p-5`}>
@@ -13,7 +13,7 @@ function Compare({ rows }) {
         <span aria-hidden="true" className={`relative h-6 w-11 rounded-full border border-control ${after ? 'bg-btn' : ''}`}>
           <span className={`absolute top-0.5 size-4.5 rounded-full bg-text transition-all ${after ? 'left-5.5' : 'left-0.5'}`} />
         </span>
-        Show the clinic with our system
+        {label}
       </button>
       <dl role="status" className="mt-4 divide-y divide-border">
         {rows.map(([topic, before, then]) => (
@@ -27,13 +27,13 @@ function Compare({ rows }) {
   )
 }
 
-function Phases({ phases }) {
+function Phases({ phases, label = 'Project phases', noun = 'Phase' }) {
   return (
-    <Tabs label="Project phases" items={phases.map(([label, text]) => ({ label, text }))}>
+    <Tabs label={label} items={phases.map(([label, text]) => ({ label, text }))}>
       {(phase, i) => (
         <p className={`${card} p-5 leading-relaxed`}>
           <span className="font-semibold text-heading">
-            Phase {i + 1} of {phases.length}:{' '}
+            {noun} {i + 1} of {phases.length}:{' '}
           </span>
           {phase.text}
         </p>
@@ -77,8 +77,9 @@ export function Levels() {
 }
 
 export default function StoryExtra({ type, story }) {
-  if (type === 'compare') return <Compare rows={story.compare} />
+  if (type === 'compare') return <Compare rows={story.compare} label={story.compareLabel ?? 'Show the clinic with our system'} />
   if (type === 'phases') return <Phases phases={story.phases} />
+  if (type === 'sale') return <Phases phases={story.sale} label="Steps of a sale" noun="Step" />
   if (type === 'levels') return <Levels />
   if (type === 'reports') return <Gallery shots={galleries.clinic.shots.filter((s) => s.group === 'Reports')} label="PDF report" />
   return null

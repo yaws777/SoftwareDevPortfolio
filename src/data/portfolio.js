@@ -78,6 +78,28 @@ export const projects = [
     ],
     downloadNote: 'The iOS file is unsigned: install it with a sideloading tool such as AltStore or Sideloadly.',
   },
+  {
+    id: 'beanbrew',
+    episode: 'Episode III',
+    type: 'Web app',
+    title: 'Bean & Brew: Coffee Shop POS & Inventory',
+    period: 'Aug – Dec 2026',
+    image: {
+      src: '/images/beanbrew.webp',
+      alt: 'Bean & Brew cashier terminal: a menu of coffee and pastries beside the current order and a Charge button',
+    },
+    problem:
+      'A coffee shop ran on order slips, a calculator and shelf checks. Orders got lost, stock ran out without warning, and the owner added up receipts by hand.',
+    role: 'Developer on a four-person capstone team, built for a client who requested it.',
+    challenge:
+      'One sale, one transaction: the database prices the order, checks payment, saves it and deducts every recipe ingredient together, or saves nothing.',
+    stack: ['React', 'Tailwind CSS', 'Supabase', 'PostgreSQL'],
+    links: {
+      demo: 'https://project-ni-albert.vercel.app',
+      github: 'https://github.com/yaws777/ProjectNiAlbert',
+    },
+    downloads: [],
+  },
 ]
 
 export const services = [

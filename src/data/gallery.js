@@ -11,11 +11,24 @@ const shot = (file, group, caption) => ({
 
 export const galleries = {
   clinic: {
-    note: 'Sample data from our capstone paper. Screens that show personal details are left out or cropped.',
+    note: 'Sample data from our capstone paper. Screens that show personal details are left out or cropped. Doctor and Live demo shots come from the running system at ecms.dpdns.org; Patient Records is left out because it lists real student names.',
     shots: [
       shot('clinic-landing', 'Public', 'Landing page with the four portals'),
       shot('clinic-objectives', 'Public', 'System objectives, filterable by group'),
       shot('clinic-login', 'Public', 'Login portal'),
+      shot('clinic-features', 'Public', 'Feature overview: records, care, insights and requests'),
+      shot('clinic-doctor-dashboard', 'Doctor', 'Doctor dashboard: patients seen, monthly check-ups and the appointment calendar'),
+      shot('clinic-doctor-charts', 'Doctor', 'Doctor dashboard: weekly appointments and visit purposes'),
+      shot('clinic-doctor-checkups', 'Doctor', 'Check-ups: upcoming, on-going, past and archived, with search and filters'),
+      shot('clinic-doctor-schedule', 'Doctor', 'My Schedule: calendar for listings, follow-ups and walk-ins'),
+      shot('clinic-doctor-templates', 'Doctor', 'Assessment templates for check-up forms'),
+      shot('clinic-doctor-queue', 'Doctor', 'Doctor check-up: patients wait by queue number, not in line'),
+      shot('clinic-doctor-next', 'Doctor', 'Doctor calls the next number: #3 done, #4 now'),
+      shot('clinic-demo-student', 'Live demo', 'Student picks what hurts and walks into the clinic'),
+      shot('clinic-demo-vitals', 'Live demo', 'Nurse records temperature, pulse and blood pressure'),
+      shot('clinic-demo-medicine', 'Live demo', 'Medicine given, and the stock count drops by itself'),
+      shot('clinic-demo-sms', 'Live demo', 'Parent gets an SMS about the visit'),
+      shot('clinic-demo-trends', 'Live demo', 'Clinic sees which conditions are going around'),
       shot('clinic-dashboard', 'Nurse', 'Nurse dashboard: requirements, requests, schedules and stock alerts'),
       shot('clinic-inventory', 'Nurse', 'Medicine inventory with low and critical stock status'),
       shot('clinic-requirements', 'Nurse', 'Medical requirements per course and strand'),

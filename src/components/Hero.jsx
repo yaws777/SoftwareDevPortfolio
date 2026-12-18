@@ -13,7 +13,7 @@ export default function Hero() {
     <section aria-labelledby="hero-title" className={`${container} grid flex-1 content-center items-center gap-14 py-14 sm:py-20 lg:grid-cols-[1.2fr_1fr] lg:py-6`}>
       <div>
         <p className="text-sm font-semibold uppercase tracking-[0.25em] text-link">{profile.role}</p>
-        <h1 id="hero-title" className="mt-4 font-display text-4xl font-black leading-tight sm:text-6xl lg:text-[clamp(2.25rem,8svh,3.75rem)]">
+        <h1 id="hero-title" className="mt-4 font-display text-4xl font-black leading-tight sm:text-6xl lg:text-[clamp(2rem,min(8svh,4.4vw),3.75rem)]">
           Hi, I’m{' '}
           <span className="relative inline-block border-2 border-saber px-3 text-heading">
             {profile.firstName}

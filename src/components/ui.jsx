@@ -35,13 +35,16 @@ export function Section({ id, title, kicker, children }) {
   }, [])
 
   return (
-    <section id={id} aria-labelledby={`${id}-title`} className={`${container} py-10 sm:py-14`}>
-      <p className="text-sm font-semibold uppercase tracking-[0.25em] text-muted">{kicker}</p>
-      <h2 id={`${id}-title`} className="mt-2 font-display text-2xl font-bold text-heading sm:text-4xl">
-        {title}
-      </h2>
-      <div ref={ref} className="saber mt-4" data-lit={lit} aria-hidden="true" />
-      <div className="mt-8">{children}</div>
+    // Each section fills the screen under the header, so jumping to it shows that section alone.
+    <section id={id} aria-labelledby={`${id}-title`} className={`${container} flex min-h-[calc(100svh-4rem-1px)] flex-col py-6 sm:py-6`}>
+      <div className="my-auto">
+        <p className="text-sm font-semibold uppercase tracking-[0.25em] text-muted">{kicker}</p>
+        <h2 id={`${id}-title`} className="mt-2 font-display text-2xl font-bold text-heading sm:text-4xl">
+          {title}
+        </h2>
+        <div ref={ref} className="saber mt-4" data-lit={lit} aria-hidden="true" />
+        <div className="mt-4">{children}</div>
+      </div>
     </section>
   )
 }

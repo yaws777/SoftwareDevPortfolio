@@ -49,21 +49,21 @@ function ProjectCard({ project }) {
   return (
     <article {...tiltProps()} className={`${card} group relative flex w-full flex-col overflow-hidden transition-[border-color,transform] hover:border-link`}>
       <div className="holo">
-        <img src={project.image.src} alt={project.image.alt} width="960" height="540" loading="lazy" decoding="async" className="aspect-video w-full object-cover" />
+        <img src={project.image.src} alt={project.image.alt} width="960" height="540" loading="lazy" decoding="async" className="aspect-video w-full object-cover md:aspect-auto md:h-[clamp(5rem,12svh,16rem)]" />
       </div>
-      <div className="flex flex-1 flex-col gap-4 p-5">
+      <div className="flex flex-1 flex-col gap-3 p-4">
         <header>
           <p className="text-sm font-semibold uppercase tracking-widest text-muted">
             {project.episode} · {project.period}
           </p>
-          <h3 className="mt-2 font-display text-lg font-bold">
+          <h3 className="mt-1 font-display text-lg font-bold">
             <Link to={`/projects/${project.id}`} className="after:absolute after:inset-0 after:content-['']">
               {project.title}
               <span className="sr-only">: read the origin story</span>
             </Link>
           </h3>
         </header>
-        <p className="line-clamp-3 leading-relaxed text-muted">{project.problem}</p>
+        <p className="line-clamp-3 leading-relaxed text-muted [@media(min-width:768px)_and_(max-height:850px)]:line-clamp-2">{project.problem}</p>
         <ul aria-label="Tech stack" className="flex flex-wrap gap-2">
           {project.stack.map((tech) => (
             <li key={tech} className="flex items-center gap-1.5 rounded-full border border-border px-3 py-1 text-sm">
@@ -140,7 +140,7 @@ function Carousel({ items, label }) {
       <ul
         ref={track}
         onScroll={update}
-        className="flex snap-x snap-mandatory gap-8 overflow-x-auto py-3 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
+        className="flex snap-x snap-mandatory gap-8 overflow-x-auto py-1 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
       >
         {items.map((project, i) => (
           <li
@@ -153,7 +153,7 @@ function Carousel({ items, label }) {
           </li>
         ))}
       </ul>
-      <div className="mt-4 flex items-center justify-between gap-4">
+      <div className="mt-2 flex items-center justify-between gap-4">
         <p role="status" className="text-sm font-semibold text-muted">
           {pos.from === pos.to ? pos.from : `${pos.from}–${pos.to}`} of {items.length}
         </p>
@@ -179,7 +179,7 @@ export default function Projects() {
 
   return (
     <Section id="projects" kicker="The saga so far" title="Featured Projects">
-      <div role="group" aria-label="Filter projects" className="mb-8 flex flex-wrap gap-2">
+      <div role="group" aria-label="Filter projects" className="mb-4 flex flex-wrap gap-2">
         {filters.map((name) => (
           <button
             key={name}

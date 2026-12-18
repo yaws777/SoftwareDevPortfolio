@@ -12,7 +12,7 @@ export const profile = {
   photo: { src: '/images/profile.png', alt: 'Portrait of Yahweh D. Bernardo in a dark suit and tie', width: 308, height: 257 },
   resume: { href: '/Yahweh-Bernardo-Resume.pdf', filename: 'Yahweh-Bernardo-Resume.pdf' },
   github: 'https://github.com/yaws777',
-  linkedin: '', // Add your LinkedIn URL to show the icon.
+  linkedin: 'https://www.linkedin.com/in/yahweh-bernardo-91119a3a1/',
 }
 
 // Finishes the sentence "I build …" in the hero.

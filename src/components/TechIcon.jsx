@@ -18,10 +18,12 @@ const generic = {
   'Query optimization': Gauge, 'VS Code': Code, Aiven: Database, 'C#': Hash, 'AI tools': Sparkles,
 }
 
-// Very dark brand colors would vanish on the dark theme, so those keep the text color.
-const tooDark = (hex) => {
+// Very dark brand colors vanish on the dark theme and very light ones (Unity is white)
+// vanish on the light theme, so both keep the text color.
+const lacksContrast = (hex) => {
   const [r, g, b] = [0, 2, 4].map((i) => parseInt(hex.slice(i, i + 2), 16))
-  return 0.299 * r + 0.587 * g + 0.114 * b < 90
+  const luma = 0.299 * r + 0.587 * g + 0.114 * b
+  return luma < 90 || luma > 240
 }
 
 /** Decorative: always render the technology's name next to it. */
@@ -34,7 +36,7 @@ export default function TechIcon({ name, className = 'size-4', colored = true })
         fill="currentColor"
         aria-hidden="true"
         className={`shrink-0 ${className}`}
-        style={colored && !tooDark(brand.hex) ? { color: `#${brand.hex}` } : undefined}
+        style={colored && !lacksContrast(brand.hex) ? { color: `#${brand.hex}` } : undefined}
       >
         <path d={brand.path} />
       </svg>

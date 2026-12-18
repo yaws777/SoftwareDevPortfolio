@@ -167,13 +167,6 @@ export const stories = {
         extra: 'phases',
       },
       {
-        title: 'Trusting the database, not the browser',
-        body: [
-          'The browser never sends prices. The database reprices every line, checks the payment and locks the stock rows it needs, so two sales at the same moment can neither oversell nor deadlock. A retry after a dropped connection returns the same order instead of charging twice.',
-          'Security rules sit beside each table, so a barista or cashier cannot reach the owner’s dashboard even by calling the database directly.',
-        ],
-      },
-      {
         title: 'The verdict so far',
         body: [
           'The database test suite passed 100 of 100 checks on December 17, 2026. It covers security rules, sale and rollback, payments and discounts, voids and stock returns, and reports.',

@@ -9,6 +9,7 @@ import ProjectHeader from '../components/ProjectHeader.jsx'
 import StoryExtra from '../components/StoryExtras.jsx'
 import { Reveal } from '../components/Effects.jsx'
 import { DownloadButtons, ProjectLinks } from '../components/Projects.jsx'
+import RepoActivity from '../components/RepoActivity.jsx'
 import { container, primaryButton, secondaryButton } from '../components/ui.jsx'
 import NotFound from './NotFound.jsx'
 
@@ -106,6 +107,7 @@ function Story({ project, story }) {
                 </Link>
               )}
             </div>
+            <RepoActivity url={project.links.github} />
             <ProjectLinks project={project} />
             <DownloadButtons project={project} />
           </div>

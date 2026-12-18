@@ -22,7 +22,7 @@
         var light = saved ? saved === 'light' : matchMedia('(prefers-color-scheme: light)').matches
         document.documentElement.dataset.theme = light ? 'light' : 'dark'
         var motion = localStorage.getItem('motion')
-        document.documentElement.dataset.motion = motion || (matchMedia('(prefers-reduced-motion: reduce)').matches ? 'reduced' : 'full')
+        document.documentElement.dataset.motion = motion || 'full'
       } catch (e) {}
     </script>
   </head>

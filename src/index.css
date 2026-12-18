@@ -207,7 +207,7 @@ body:has(dialog[open]) {
   50% { opacity: 0; }
 }
 
-/* Motion off: set from the system preference, or by the visitor with the header switch. */
+/* Motion off: set by the visitor with the header switch. Animations are on by default. */
 :root[data-motion="reduced"] {
   scroll-behavior: auto;
 

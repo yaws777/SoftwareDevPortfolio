@@ -16,7 +16,7 @@ export const profile = {
 }
 
 // Finishes the sentence "I build …" in the hero.
-export const heroPhrases = ['web apps with React and Node.js.', 'games with Unity.']
+export const heroPhrases = ['web apps with React.js.', 'games with Unity.']
 
 export const heroBadges = ['React', 'Node.js', 'MySQL', 'Unity']
 

@@ -120,13 +120,13 @@ export const stories = {
   beanbrew: {
     opening: 'A long time ago, behind a coffee counter not so far away…',
     highlight: {
-      title: 'Why we built it',
-      text: 'A client asked us for one system where a sale is written down once, then reused for the barista, the stock room and the owner’s reports.',
+      title: 'Why I built it',
+      text: 'A client asked me for one system where a sale is written down once, then reused for the barista, the stock room and the owner’s reports.',
       detail: 'Bean & Brew replaces order slips, calculator totals and shelf checks with a single shared database.',
     },
     crawl: [
       'In a busy coffee shop, orders travel on paper slips. Totals come from a calculator, stock is judged by eye, and the owner adds up receipts at closing time.',
-      'A client asks a four-person capstone team for something better: one screen for every role, from the counter to the stock room…',
+      'A client asks a developer for something better: one screen for every role, from the counter to the stock room…',
     ],
     compareLabel: 'Show the shop with Bean & Brew',
     chapters: [
@@ -162,7 +162,7 @@ export const stories = {
       {
         title: 'From blueprint to build',
         body: [
-          'We followed the Waterfall method, because the needs of a coffee shop could be defined early. The database came first, then the screens, one role at a time.',
+          'I followed the Waterfall method, because the needs of a coffee shop could be defined early. The database came first, then the screens, one role at a time.',
         ],
         extra: 'phases',
       },

@@ -90,7 +90,7 @@ export const projects = [
     },
     problem:
       'A coffee shop ran on order slips, a calculator and shelf checks. Orders got lost, stock ran out without warning, and the owner added up receipts by hand.',
-    role: 'Developer on a four-person capstone team, built for a client who requested it.',
+    role: 'Developer of the application, built for a client who requested it.',
     challenge:
       'One sale, one transaction: the database prices the order, checks payment, saves it and deducts every recipe ingredient together, or saves nothing.',
     stack: ['React', 'Tailwind CSS', 'Supabase', 'PostgreSQL'],

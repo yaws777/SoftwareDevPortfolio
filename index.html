@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Yahweh D. Bernardo | Junior Software Developer</title>
+    <meta name="description" content="Portfolio of Yahweh D. Bernardo, a junior software developer in Baliuag, Philippines building web apps with React, Node.js and MySQL, and games with Unity." />
+    <meta name="theme-color" content="#07090f" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Yahweh D. Bernardo | Junior Software Developer" />
+    <meta property="og:description" content="Web apps with React, Node.js and MySQL, and games with Unity. Read the story behind each project." />
+    <!-- After deploying, change to a full URL (https://your-domain/og.png) so link previews load it. -->
+    <meta property="og:image" content="/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <script>
+      // Set the saved theme before first paint to avoid a flash.
+      try {
+        var saved = localStorage.getItem('theme')
+        var light = saved ? saved === 'light' : matchMedia('(prefers-color-scheme: light)').matches
+        document.documentElement.dataset.theme = light ? 'light' : 'dark'
+        var motion = localStorage.getItem('motion')
+        document.documentElement.dataset.motion = motion || (matchMedia('(prefers-reduced-motion: reduce)').matches ? 'reduced' : 'full')
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>Enable JavaScript to view this portfolio.</noscript>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
